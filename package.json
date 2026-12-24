@@ -393,7 +393,7 @@
         "base-64": "^1.0.0",
         "fast-glob": "^3.2.8",
         "node-fetch": "^2.6.7",
-        "properties-file": "^3.6.0",
+        "properties-file": "^5.0.8",
         "saxon-js": "^2.6.0",
         "semver": "^7.5.4",
         "tmp": "^0.2.4",
